@@ -1,4 +1,4 @@
-Module Plan
+**Module Plan**
 
 Data Preparation
 
