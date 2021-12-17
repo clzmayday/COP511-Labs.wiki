@@ -20,7 +20,7 @@ Visualisation
 
 6	Data Visualisation (lab)	                2	
 
-7	GitHub (tutorial)	                        2	
+7	GitHub (tutorial - their cv                     2	
 
 8	GitHub (lab)	                                2
 	
