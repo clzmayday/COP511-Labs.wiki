@@ -9,11 +9,18 @@ Visualisation
 	Lab Schedule	Hours	Working on the lab
 			
 1	Data Preparation/pre-processing (tutorial)	1	
+
 2	Data Preparation/pre-processing (lab)	        2	
+
 3	Data Analysis (tutorial)	                1	
+
 4	Data Analysis (lab)	                        2	
+
 5	Data Visualisation (tutorial)	                2	
+
 6	Data Visualisation (lab)	                2	
+
 7	GitHub (tutorial)	                        2	
+
 8	GitHub (lab)	                                2
 	
