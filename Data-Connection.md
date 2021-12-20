@@ -10,7 +10,7 @@
 
 ## 3. You will see this screen when you successfully connect to your data.
 
-_You can change the Data Source Name which has been marked as red boxes_
+`You can change the Data Source Name which has been marked as red boxes`
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/04.png)
 
