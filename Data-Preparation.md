@@ -12,11 +12,17 @@ Maintains the appropriate level of detail, does not lose data, keeps appropriate
 
 ### How to relate Player_Info to Club Info?
 
-1. Drag the Club_Info.csv table to the canvas. When you see the "noodle" between the two tables, drop that table.
+1. Drag the **Club_Info.csv** to the canvas. When you see the "noodle" between the two tables, drop that table.
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/06.png)
 
 2. Select **Club ID** in the field for both related tables.
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/05.png)
+
+### Task 1: Relate **MatchInfo2020.csv** with **Club_Info.csv**
+
+`asdsa`
 
 
 
