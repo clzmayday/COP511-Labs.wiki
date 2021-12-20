@@ -1,10 +1,12 @@
 **Module Plan**
 
-Data Preparation
+All Tutorial [https://help.tableau.com/current/pro/desktop/en-us/default.htm](https://help.tableau.com/current/pro/desktop/en-us/default.htm)
 
-Data Analysis
+Data Preparation   [https://help.tableau.com/current/pro/desktop/en-us/datasource_prepare.htm](https://help.tableau.com/current/pro/desktop/en-us/datasource_prepare.htm)
 
-Visualisation
+Data Analysis [https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields.htm](https://help.tableau.com/current/pro/desktop/en-us/calculations_calculatedfields.htm)
+
+Visualisation 
 
 	Lab Schedule	                             Hours	Working on the lab
 			
