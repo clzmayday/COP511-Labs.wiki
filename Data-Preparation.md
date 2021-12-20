@@ -16,3 +16,5 @@ Establish the potential for joins between two tables based on related fields. Do
 Maintains the appropriate level of detail, does not lose data, keeps appropriate aggregations, and handles nulls.
 
 **Check Data**
+
+**Data Preprocessing**
