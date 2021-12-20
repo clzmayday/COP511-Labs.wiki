@@ -1,10 +1,24 @@
-# Step 1: 
+# Data Preparation
 
-**Relate Data**
+## 1. Relate Data
 
-Establish the potential for joins between two tables based on related fields. Does not merge data together to create a new, fixed table. During analysis, queries the relevant tables automatically using the contextually-appropriate joins to generate a custom table of data for that analysis.
+Establish the potential for joins between two tables based on related fields. 
+
+Does not merge data together to create a new, fixed table. 
+
+During analysis, queries the relevant tables automatically using the contextually-appropriate joins to generate a custom table of data for that analysis.
 
 Maintains the appropriate level of detail, does not lose data, keeps appropriate aggregations, and handles nulls.
+
+### How to relate Player_Info to Club Info?
+
+1. Drag the Club_Info.csv table to the canvas. When you see the "noodle" between the two tables, drop that table.
+
+2. Select **Club ID** in the field for both related tables.
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/05.png)
+
+
 
 **Union Data**
 
