@@ -36,6 +36,10 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/07.png)
 
+2. Double-click or drag another table to the join canvas.
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/08.png)
+
 ## 3. Union Data
 
 You can union your data to combine two or more tables by appending values (rows) from one table to another. To union your data in the Tableau data source, the tables must have the same basic column structure.
