@@ -10,6 +10,28 @@ Establish the potential for joins between two tables based on related fields. Do
 
 Maintains the appropriate level of detail, does not lose data, keeps appropriate aggregations, and handles nulls.
 
+***
+
+**Performance Option**
+
+**Cardinality options**
+
+Select Many if the field values aren't unique, or you don't know. Tableau will aggregate the relevant data before forming joins during analysis.
+
+Select One if field values are unique. During analysis, the relevant data will be joined before aggregation.
+
+Setting this option correctly optimizes queries in the workbook when the field values in the relationship are unique. However, selecting One when field values aren’t unique can result in duplicate aggregate values being shown in the view.
+
+**Referential Integrity options**
+
+**Referential Integrity settings determine the type of join used to get the dimension values for a measure during analysis.**
+
+Select Some Records Match if some values in the field don't have a match in the other table, or you don't know. During analysis, Tableau uses outer joins to get dimensions values for a measure. All measure values will be shown in the view, even unmatched measures.
+
+Select All Records Match if values in the field are guaranteed to have a match in the other table. This setting generates fewer and simpler joins during analysis and optimizes queries. You might see inconsistent results during analysis (unmatched values removed or missing in view) if there are unmatched values in this table.
+
+***
+
 ### How to relate **Player_Info.csv** to **Club_Info.csv**?
 
 1. Drag the **Club_Info.csv** to the canvas. When you see the "noodle" between the two tables, drop that table.
@@ -20,6 +42,8 @@ Maintains the appropriate level of detail, does not lose data, keeps appropriate
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/05.png)
 
+***
+
 ### Task 1: Relate **MatchInfo2020.csv** with **Club_Info.csv**
 
 `Hint: You can add more than one field when building the relationship`
@@ -29,6 +53,20 @@ Maintains the appropriate level of detail, does not lose data, keeps appropriate
 It is often necessary to combine data from multiple places—different tables or even data sources—to perform a desired analysis. Depending on the structure of the data and the needs of the analysis, there are several ways to combine the tables.
 
 Merge two tables of data based on a join clause and join type to form a new, fixed table of data. Often used to add new columns of data across the same basic row structure. May cause data loss with some join types if fields are not present in all tables. May cause data duplication if tables are at different levels of detail.
+
+***
+
+**Join Type**
+
+1. Inner - When you use an inner join to combine tables, the result is a table that contains values that have matches in both tables. When a value doesn't match across both tables, it is dropped entirely.
+
+2. Left - When you use a left join to combine tables, the result is a table that contains all values from the left table and corresponding matches from the right table. When a value in the left table doesn't have a corresponding match in the right table, you see a null value in the data grid.
+
+3. Right - When you use a right join to combine tables, the result is a table that contains all values from the right table and corresponding matches from the left table. When a value in the right table doesn't have a corresponding match in the left table, you see a null value in the data grid.
+
+4. Full Outer - When you use a full outer join to combine tables, the result is a table that contains all values from both tables. When a value from either table doesn't have a match with the other table, you see a null value in the data grid.
+
+***
 
 ### How to relate **Player_Stat.csv** to **Player_Info.csv**?
 
