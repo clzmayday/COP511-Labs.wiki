@@ -78,7 +78,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/08.png)
 
-3. Check **Join Type** and **Join Clause** are correct
+3. Check **Join Type** is **Inner** and **Join Clause** is **Player ID**
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/09.png)
 
