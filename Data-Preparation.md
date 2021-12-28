@@ -68,7 +68,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ***
 
-### How to relate **Player_Stat.csv** to **Player_Info.csv**?
+### How to join **Player_Stat.csv** to **Player_Info.csv**?
 
 1. Select Open from the menu or double-click the first table to open the join canvas (physical layer).
 
@@ -85,6 +85,9 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 ## 3. Union Data
 
 You can union your data to combine two or more tables by appending values (rows) from one table to another. To union your data in the Tableau data source, the tables must have the same basic column structure.
+
+
+***
 
 
 
