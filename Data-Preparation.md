@@ -89,6 +89,17 @@ You can union your data to combine two or more tables by appending values (rows)
 
 ***
 
+### How to union **Match_Info2020.csv** to **Match_Info2021.csv**?
+
+1. Select Open from the menu or double-click the **Match_Info2020.csv** to open the join canvas (physical layer).
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/10.png)
+
+2. Drag **Match_Info2021.csv** below to the **Match_Info2020.csv**. 
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/11.png)
+
+3. Select the **Match ID** if the field is not matched
 
 
 
