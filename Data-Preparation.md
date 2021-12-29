@@ -44,9 +44,10 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-### Task 1: Relate **MatchInfo2020.csv** with **Club_Info.csv**
+### **Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv**
 
-`Hint: You can add more than one field when building the relationship`
+### **Question 1**: When relating the **MatchInfo2020.csv** with **Club_Info.csv**, what is the cardinality options for both tables?
+
 
 ## 2. Join Data
 
@@ -101,10 +102,5 @@ You can union your data to combine two or more tables by appending values (rows)
 
 3. Select the **Match ID** if the field is not matched
 
-
-
-
-
-**Check Data**
 
 **Data Preprocessing**
