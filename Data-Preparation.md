@@ -38,7 +38,7 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/06.png)
 
-2. Select **Club ID** in the field for both related tables.
+2. Select **Club** for **Player_Info.csv** and **Name** for **Club_Info.csv** in the field for both related tables.
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/05.png)
 
@@ -80,7 +80,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/08.png)
 
-3. Check **Join Type** is **Inner** and **Join Clause** is **Player ID**
+3. Check **Join Type** is **Inner** and **Join Clause** is **Name**
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/09.png)
 
