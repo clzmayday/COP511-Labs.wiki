@@ -44,10 +44,11 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-### **Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv**
+**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv**
 
-### **Question 1**: When relating the **MatchInfo2020.csv** with **Club_Info.csv**, what is the cardinality options for both tables?
+**Question 1**: When relating the **MatchInfo2020.csv** with **Club_Info.csv**, what is the cardinality options for both tables?
 
+***
 
 ## 2. Join Data
 
@@ -82,6 +83,16 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 3. Check **Join Type** is **Inner** and **Join Clause** is **Player ID**
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/09.png)
+
+***
+
+**Task 2:** Join the **Club_Stat.csv** to **Club_Info.csv**
+
+**Task 3:** Join the **Match_Info2020.csv** to **Match_Stat2020.csv**
+
+**Question 2:**  When using **left join** to join the left and right tables, what will happened  if the number of rows of the left tables is larger than the right tables?
+
+***
 
 ## 3. Union Data
 
