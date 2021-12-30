@@ -44,9 +44,11 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv**
+**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv** with only considering the home club as the related field.
 
-**Question 1**: When relating the **MatchInfo2020.csv** with **Club_Info.csv**, what is the cardinality options for both tables?
+**Question 1**: In Task 1, what does _only considering the home club as the related field_ mean?
+
+**Question 2**: In Task 1, what is the cardinality options for both tables?
 
 ***
 
