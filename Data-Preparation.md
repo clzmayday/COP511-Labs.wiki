@@ -127,25 +127,25 @@ When field names in the union do not match, fields in the union contain null val
 
 ## 4. Data Preprocessing
 
-Field Type
+**Field Type**
 
-Merge Fields
+**Merge Fields**
 
-Filter Data
+**Filter Data and Field**
 
-Pivot Data
+**Pivot Data**
 
-Split Data
+**Split Data**
 
-Calculations
+**Calculations**
 
-Groups
+**Groups**
 
-Sets
+**Sets**
 
-Bins
+**Bins**
 
-Parameters
+**Parameters**
 
 
 
