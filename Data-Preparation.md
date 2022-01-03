@@ -125,3 +125,30 @@ When field names in the union do not match, fields in the union contain null val
 
 
 **Data Preprocessing**
+
+Field Type
+
+Merge Fields
+
+Filter Data
+
+Pivot Data
+
+Split Data
+
+Calculations
+
+Groups
+
+Sets
+
+Bins
+
+Parameters
+
+
+
+
+
+
+
