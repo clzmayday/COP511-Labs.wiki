@@ -149,6 +149,8 @@ When field names in the union do not match, fields in the union contain null val
 
 **Task 5:** Merge the fields which are mismatched
 
+***
+
 **Clean Fields**
 
 After joining data, there are some fields that might be meaningless or duplicated. These fields can be hidden for avoiding confusion.
@@ -161,6 +163,13 @@ After joining data, there are some fields that might be meaningless or duplicate
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/17.png)
 
+***
+
+**Question 5: ** Check all tables, write which fields need to be hidden?
+
+**Task 6: ** Hide these fields
+
+***
 
 **Pivot Data**
 
