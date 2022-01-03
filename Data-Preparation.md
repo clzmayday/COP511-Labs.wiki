@@ -32,21 +32,21 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-### How to relate **Player_Info.csv** to **Club_Info.csv**?
+### How to relate **Player_Info** to **Club_Info**?
 
 1. Drag the **Club_Info.csv** to the canvas. When you see the "noodle" between the two tables, drop that table.
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/06.png)
 
-2. Select **Club** for **Player_Info.csv** and **Name** for **Club_Info.csv** in the field for both related tables.
+2. Select **Club** for **Player_Info** and **Name** for **Club_Info** in the field for both related tables.
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/05.png)
 
 ***
 
-**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv** and consider **Home Club** as the relationip connection.
+**Task 1**: Relate **MatchInfo2020** with **Club_Info** and consider **Home Club** as the relationip connection.
 
-**Question 2**: In Task 1, what is the cardinality options for both tables?
+**Question 1**: In Task 1, what is the cardinality options for both tables?
 
 ***
 
@@ -70,7 +70,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ***
 
-### How to join **Player_Stat.csv** to **Player_Info.csv**?
+### How to join **Player_Stat** to **Player_Info**?
 
 1. Select Open from the menu or double-click the first table to open the join canvas (physical layer).
 
@@ -86,9 +86,9 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ***
 
-**Task 2:** Join the **Club_Stat.csv** to **Club_Info.csv**
+**Task 2:** Join the **Club_Stat** to **Club_Info**
 
-**Task 3:** Join the **Match_Info2020.csv** to **Match_Stat2020.csv**
+**Task 3:** Join the **Match_Info2020** to **Match_Stat2020**
 
 **Question 2:**  Considering the two tables in the image below, Draw four tables after the **Left Join, Right Join, Inner Join, and Outer Join**.
 
@@ -100,20 +100,28 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 You can union your data to combine two or more tables by appending values (rows) from one table to another. To union your data in the Tableau data source, the tables must have the same basic column structure.
 
-
+When field names in the union do not match, fields in the union contain null values. You can merge the non-matching fields into a single field using the merge option to remove the null values. When you use the merge option, the original fields are replaced by a new field that displays the first non-null value for each row in the non-matching fields.
 ***
 
-### How to union **Match_Info2020.csv** to **Match_Info2021.csv**?
+### How to union **Match_Info2020** to **Match_Info2021**?
 
 1. Select Open from the menu or double-click the **Match_Info2020.csv** to open the join canvas (physical layer).
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/10.png)
 
-2. Drag **Match_Info2021.csv** below to the **Match_Info2020.csv**. 
+2. Drag **Match_Info2021** below to the **Match_Info2021*. 
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/11.png)
 
 3. Select the **Match ID** if the field is not matched
+
+***
+
+**Task 4: ** Union **Match_Stat2020** to **Match_Stat2021**
+
+**Question 3: ** Considering two tables in the image below, draw the table after the **union**
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/13.png)
 
 
 **Data Preprocessing**
