@@ -24,7 +24,7 @@ Setting this option correctly optimizes queries in the workbook when the field v
 
 **Referential Integrity options**
 
-**Referential Integrity settings determine the type of join used to get the dimension values for a measure during analysis.**
+Referential Integrity settings determine the type of join used to get the dimension values for a measure during analysis.
 
 Select Some Records Match if some values in the field don't have a match in the other table, or you don't know. During analysis, Tableau uses outer joins to get dimensions values for a measure. All measure values will be shown in the view, even unmatched measures.
 
@@ -158,6 +158,8 @@ After joining data, there are some fields that might be meaningless or duplicate
 **Example: ** How to hide **Name (Player_Stat)** field? `Read and follow the steps in Tableau`
 
 1. Click the drop-down arrow of the selected field in the data grid or field list, and then select **Hide**
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/17.png)
 
 
 **Pivot Data**
