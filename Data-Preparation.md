@@ -32,7 +32,7 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-### How to relate **Player_Info** to **Club_Info**?
+**Example: ** How to relate **Player_Info** to **Club_Info**? `Read and follow the steps in Tableau`
 
 1. Drag the **Club_Info.csv** to the canvas. When you see the "noodle" between the two tables, drop that table.
 
@@ -70,7 +70,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ***
 
-### How to join **Player_Stat** to **Player_Info**?
+**Example: ** How to join **Player_Stat** to **Player_Info**? `Read and follow the steps in Tableau`
 
 1. Select Open from the menu or double-click the first table to open the join canvas (physical layer).
 
@@ -103,7 +103,7 @@ You can union your data to combine two or more tables by appending values (rows)
 When field names in the union do not match, fields in the union contain null values. You can merge the non-matching fields into a single field using the merge option to remove the null values. When you use the merge option, the original fields are replaced by a new field that displays the first non-null value for each row in the non-matching fields.
 ***
 
-### How to union **Match_Info2020** to **Match_Info2021**?
+**Example: ** How to union **Match_Info2020** to **Match_Info2021**? `Read and follow the steps in Tableau`
 
 1. Select Open from the menu or double-click the **Match_Info2020.csv** to open the join canvas (physical layer).
 
@@ -127,15 +127,50 @@ When field names in the union do not match, fields in the union contain null val
 
 ## 4. Data Preprocessing
 
-**Field Type**
+**Merge Mismatched Fields**
 
-**Merge Fields**
+When field names in the union do not match, fields in the union contain null values. You can merge the non-matching fields into a single field using the merge option to remove the null values. When you use the merge option, the original fields are replaced by a new field that displays the first non-null value for each row in the non-matching fields.
 
-**Filter Data and Field**
+***
+
+**Example: ** How to merge the fields? `Read steps only`
+
+1. Select two or more columns in the data grid or field list (Using **Ctrl** key)
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/15.png)
+
+2. Click the drop-down arrow, and then select **Merge mismatched fields**
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/16.png)
+
+***
+
+**Question 4:** I made a mistake on a field name in these tables and caused fields are mismatched. Check the tables and tell which fields are mismatched?
+
+**Task 5:** Merge the fields which are mismatched
+
+**Clean Fields**
+
+After joining data, there are some fields that might be meaningless or duplicated. These fields can be hidden for avoiding confusion.
+
+***
+
+**Example: ** How to hide **Name (Player_Stat)** field? `Read and follow the steps in Tableau`
+
+1. Click the drop-down arrow of the selected field in the data grid or field list, and then select **Hide**
+
 
 **Pivot Data**
 
 **Split Data**
+
+**Field Types**
+
+All fields in a data source have a data type. The data type reflects the kind of information stored in that field, for example integers (410), dates (1/23/2015) and strings (“Wisconsin”). The data type of a field is identified in the Data pane by one of the icons shown below.
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/14.png)
+
+You can change the data type for a field either on the Data Source page or in the Data pane.
 
 **Calculations**
 
