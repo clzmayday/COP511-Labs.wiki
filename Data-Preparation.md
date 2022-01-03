@@ -44,9 +44,7 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv** with only considering the home club as the related field.
-
-**Question 1**: In Task 1, what does _only considering the home club as the related field_ mean?
+**Task 1**: Relate **MatchInfo2020.csv** with **Club_Info.csv** and consider **Home Club** as the relationip connection.
 
 **Question 2**: In Task 1, what is the cardinality options for both tables?
 
@@ -92,7 +90,9 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 **Task 3:** Join the **Match_Info2020.csv** to **Match_Stat2020.csv**
 
-**Question 2:**  When using **left join** to join the left and right tables, what will happened  if the number of rows of the left tables is larger than the right tables?
+**Question 2:**  Considering the two tables in the image below, Draw four tables after the **Left Join, Right Join, Inner Join, and Outer Join**.
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/12.png)
 
 ***
 
