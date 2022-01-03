@@ -125,7 +125,7 @@ When field names in the union do not match, fields in the union contain null val
 
 ***
 
-**4. Data Preprocessing**
+## 4. Data Preprocessing
 
 Field Type
 
