@@ -92,7 +92,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 **Task 3:** Join the **Match_Info2020** to **Match_Stat2020**
 
-**Question 2:**  Considering the two tables in the image below, Draw four tables after the **Left Join, Right Join, Inner Join, and Outer Join**.
+**Question 2:**  Considering the two tables in the image below, Draw four tables after the **Left Join, Right Join, Inner Join, and Outer Join**. Compare and describe the results when using the different joins. 
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/12.png)
 
