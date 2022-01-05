@@ -203,7 +203,7 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 
 **Task 7:** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and Pivot Field Values as **Club Name**.
 
-`Hint: Be careful about the relation fields`
+`Hint: Re-consider the relation fields`
 
 ***
 
@@ -211,17 +211,75 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 
 If you have string fields in your data that contain multiple units of information, for example, the first and last name of a customer, it might be easier to analyze the data if you split the values in that field into separate fields. You can use split or custom split options in Tableau to separate the values based on a separator or a repeated pattern of values present in each row of the field. 
 
+***
 
+**Example:** How to split the **Player Name** `Read and follow the steps in Tableau`
 
-**Filter Data**
+1. Open a **Worksheet**
 
-**Field Types**
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/19.png)
 
-All fields in a data source have a data type. The data type reflects the kind of information stored in that field, for example integers (410), dates (1/23/2015) and strings (“Wisconsin”). The data type of a field is identified in the Data pane by one of the icons shown below.
+2. Right-click the **Name** in *Player_Info* folder 
+
+3. Select **Transoform** and then select **Split**
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/20.png) 
+
+4. Rename the generated field **Name - Split 1** to **First Name** and **Name - Split 2** to **Last Name** by right-clicking the field button
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/22.png) 
+
+5. (If the split is not correctly working) Use *Custom Split* to split the data
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/21.png) 
+
+***
+
+**Question 7:** Considering splitting the **Position** data in **Player_Info**, What is the output when splitting the data in the image below?
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/23.png) 
+
+***
+
+**Data Types**
+
+All fields in a data source have a data type. The data type reflects the kind of information stored in that field, for example, integers (410), dates (1/23/2015) and strings (“Wisconsin”). The data type of a field is identified in the Data pane by one of the icons shown below.
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/14.png)
 
 You can change the data type for a field either on the Data Source page or in the Data pane.
+
+***
+
+**Field Roles**
+
+When you connect to a new data source, Tableau assigns each field in the data source as a dimension or measure in the Data pane, depending on the type of data the field contains. 
+
+* **Dimensions** contain qualitative values (such as names, dates, or geographical data). You can use dimensions to categorize, segment, and reveal the details in your data. Dimensions affect the level of detail in the view
+* **Measures** contain numeric, quantitative values that you can measure. Measures can be aggregated. When you drag a measure into the view, Tableau applies an aggregation to that measure (by default)
+
+Tableau represents data differently in the view depending on whether the field is discrete (blue), or continuous (green). Continuous and discrete are mathematical terms. 
+
+* **Continuous** means "forming an unbroken whole, without interruption"
+* **Discrete** means "individually separate and distinct"
+
+You can change the field roles for a field either on the Data Source page or in the Data pane.
+
+***
+
+**Question 8:** Look at all data, write the field's data type and role
+
+1. Name in Player_Info
+2. City in Club_Info
+3. Time in Match_Info
+4. Nationality in Player_Info
+5. Round Number in Match_Info
+6. Stadium in Club_Info
+7. Perc Passes Completed in Player_Info
+8. Goal Difference in Club_Info
+
+***
+
 
 **Calculations**
 
