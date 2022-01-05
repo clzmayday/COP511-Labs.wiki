@@ -159,7 +159,7 @@ After joining data, there are some fields that might be meaningless or duplicate
 
 ***
 
-**Example: ** How to hide **Name (Player_Stat)** field? `Read and follow the steps in Tableau`
+**Example:** How to hide **Name (Player_Stat)** field? `Read and follow the steps in Tableau`
 
 1. Click the drop-down arrow of the selected field in the data grid or field list, and then select **Hide**
 
@@ -167,9 +167,9 @@ After joining data, there are some fields that might be meaningless or duplicate
 
 ***
 
-**Question 5: ** Check all tables, write which fields need to be hidden?
+**Question 5:** Check all tables, write which fields need to be hidden?
 
-**Task 6: ** Hide these fields
+**Task 6:** Hide these fields
 
 ***
 
@@ -179,7 +179,7 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 
 ***
 
-**Example: ** How to pivot the data? `Read the steps only`
+**Example:** How to pivot the data? `Read the steps only`
 
 1. Select two or more columns in the data grid or field list (Using **Ctrl** key)
 
@@ -195,13 +195,13 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 
 ***
 
-**Question 6: ** Read the **Match** Data, Which choice is most suitable to pivot and write the reason.
+**Question 6:** Read the **Match** Data, Which choice is most suitable to pivot and write the reason.
 1) Match ID, Round Number, Time
 2) Home Club, Away Club
 3) Home Yellow, Away Yellow, Home Red, Away Red
 4) Home Goal, Home Shot
 
-**Task 7: ** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and **Club Name**.
+**Task 7:** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and **Club Name**.
 `Hint: Be careful about the relation fields`
 
 ***
