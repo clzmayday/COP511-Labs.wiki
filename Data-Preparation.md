@@ -34,7 +34,7 @@ Select All Records Match if values in the field are guaranteed to have a match i
 
 ***
 
-**Example: ** How to relate **Player_Info** to **Club_Info**? `Read and follow the steps in Tableau`
+**Example:** How to relate **Player_Info** to **Club_Info**? `Read and follow the steps in Tableau`
 
 1. Drag the **Club_Info.csv** to the canvas. When you see the "noodle" between the two tables, drop that table.
 
@@ -72,7 +72,7 @@ Merge two tables of data based on a join clause and join type to form a new, fix
 
 ***
 
-**Example: ** How to join **Player_Stat** to **Player_Info**? `Read and follow the steps in Tableau`
+**Example:** How to join **Player_Stat** to **Player_Info**? `Read and follow the steps in Tableau`
 
 1. Select Open from the menu or double-click the first table to open the join canvas (physical layer).
 
@@ -105,7 +105,7 @@ You can union your data to combine two or more tables by appending values (rows)
 When field names in the union do not match, fields in the union contain null values. You can merge the non-matching fields into a single field using the merge option to remove the null values. When you use the merge option, the original fields are replaced by a new field that displays the first non-null value for each row in the non-matching fields.
 ***
 
-**Example: ** How to union **Match_Info2020** to **Match_Info2021**? `Read and follow the steps in Tableau`
+**Example:** How to union **Match_Info2020** to **Match_Info2021**? `Read and follow the steps in Tableau`
 
 1. Select Open from the menu or double-click the **Match_Info2020.csv** to open the join canvas (physical layer).
 
@@ -119,9 +119,9 @@ When field names in the union do not match, fields in the union contain null val
 
 ***
 
-**Task 4: ** Union **Match_Stat2020** to **Match_Stat2021**
+**Task 4:** Union **Match_Stat2020** to **Match_Stat2021**
 
-**Question 3: ** Considering two tables in the image below, draw the table after the **union**
+**Question 3:** Considering two tables in the image below, draw the table after the **union**
 
 ![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/13.png)
 
@@ -135,7 +135,7 @@ When field names in the union do not match, fields in the union contain null val
 
 ***
 
-**Example: ** How to merge the fields? `Read steps only`
+**Example:** How to merge the fields? `Read steps only`
 
 1. Select two or more columns in the data grid or field list (Using **Ctrl** key)
 
