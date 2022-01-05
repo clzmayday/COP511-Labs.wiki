@@ -201,7 +201,7 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 3) Home Yellow, Away Yellow, Home Red, Away Red
 4) Home Goal, Home Shot
 
-**Task 7:** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and **Club Name**.
+**Task 7:** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and Pivot Field Values as **Club Name**.
 
 `Hint: Be careful about the relation fields`
 
