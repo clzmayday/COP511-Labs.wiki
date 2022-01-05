@@ -202,11 +202,16 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 4) Home Goal, Home Shot
 
 **Task 7:** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and **Club Name**.
+
 `Hint: Be careful about the relation fields`
 
 ***
 
 **Split Data**
+
+If you have string fields in your data that contain multiple units of information, for example, the first and last name of a customer, it might be easier to analyze the data if you split the values in that field into separate fields. You can use split or custom split options in Tableau to separate the values based on a separator or a repeated pattern of values present in each row of the field. 
+
+
 
 **Filter Data**
 
