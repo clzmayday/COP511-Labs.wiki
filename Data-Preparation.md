@@ -175,7 +175,40 @@ After joining data, there are some fields that might be meaningless or duplicate
 
 **Pivot Data**
 
+Sometimes, analyzing data that is stored in a crosstab format can be difficult in Tableau. When working with Microsoft Excel, text file, Google Sheets, and .pdf data sources, you can pivot your data from crosstab format into the columnar format.
+
+***
+
+**Example: ** How to pivot the data? `Read the steps only`
+
+1. Select two or more columns in the data grid or field list (Using **Ctrl** key)
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/15.png)
+
+2. Click the drop-down arrow, and then select **Pivot**
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/16.png)
+
+3. The screen will have two more fields called **Pivot Field Names** and **Pivot Field Values** and look like below
+
+![](https://github.com/clzmayday/NeverFindMe/blob/main/Image/18.png)
+
+***
+
+**Question 6: ** Read the **Match** Data, Which choice is most suitable to pivot and write the reason.
+1) Match ID, Round Number, Time
+2) Home Club, Away Club
+3) Home Yellow, Away Yellow, Home Red, Away Red
+4) Home Goal, Home Shot
+
+**Task 7: ** Pivot **Home Club** and **Away Club** and renamed the Pivot Field Names as **Home/Away** and **Club Name**.
+`Hint: Be careful about the relation fields`
+
+***
+
 **Split Data**
+
+**Filter Data**
 
 **Field Types**
 
