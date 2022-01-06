@@ -129,7 +129,7 @@ When field names in the union do not match, fields in the union contain null val
 
 ## 4. Data Preprocessing
 
-**Merge Mismatched Fields**
+### 1. Merge Mismatched Fields
 
 When field names in the union do not match, fields in the union contain null values. You can merge the non-matching fields into a single field using the merge option to remove the null values. When you use the merge option, the original fields are replaced by a new field that displays the first non-null value for each row in the non-matching fields.
 
@@ -153,7 +153,7 @@ When field names in the union do not match, fields in the union contain null val
 
 ***
 
-**Clean Fields**
+### 2. Clean Fields
 
 After joining data, there are some fields that might be meaningless or duplicated. These fields can be hidden for avoiding confusion.
 
@@ -173,7 +173,7 @@ After joining data, there are some fields that might be meaningless or duplicate
 
 ***
 
-**Pivot Data**
+### 3. Pivot Data
 
 Sometimes, analyzing data that is stored in a crosstab format can be difficult in Tableau. When working with Microsoft Excel, text file, Google Sheets, and .pdf data sources, you can pivot your data from crosstab format into the columnar format.
 
@@ -207,7 +207,7 @@ Sometimes, analyzing data that is stored in a crosstab format can be difficult i
 
 ***
 
-**Split Data**
+### 4. Split Data
 
 If you have string fields in your data that contain multiple units of information, for example, the first and last name of a customer, it might be easier to analyze the data if you split the values in that field into separate fields. You can use split or custom split options in Tableau to separate the values based on a separator or a repeated pattern of values present in each row of the field. 
 
@@ -241,7 +241,7 @@ If you have string fields in your data that contain multiple units of informatio
 
 ***
 
-**Data Types**
+### 5. Data Types
 
 All fields in a data source have a data type. The data type reflects the kind of information stored in that field, for example, integers (410), dates (1/23/2015) and strings (“Wisconsin”). The data type of a field is identified in the Data pane by one of the icons shown below.
 
@@ -251,7 +251,7 @@ You can change the data type for a field either on the Data Source page or in th
 
 ***
 
-**Field Roles**
+### 6. Field Roles
 
 When you connect to a new data source, Tableau assigns each field in the data source as a dimension or measure in the Data pane, depending on the type of data the field contains. 
 
