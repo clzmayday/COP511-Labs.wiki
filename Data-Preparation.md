@@ -281,15 +281,6 @@ You can change the field roles for a field either on the Data Source page or in 
 ***
 
 
-**Calculations Field**
-
-**Groups**
-
-**Sets**
-
-**Bins**
-
-**Parameters**
 
 
 
