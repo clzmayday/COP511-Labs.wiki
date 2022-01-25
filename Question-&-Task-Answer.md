@@ -176,5 +176,21 @@ Yes; Because the two tables are related.
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T7.png)
 
 
+**Task 8:**
 
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T8.png)
+
+**Question 11:**
+
+Yes
+
+**Challenge Task 9:**
+
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.1.png)
+
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.2.png)
+
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.3.png)
+
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.4.png)
 
