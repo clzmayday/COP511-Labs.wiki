@@ -131,6 +131,8 @@ Yes
 
 **Task 3:**
 
+![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T3.0.png)
+
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T3.1.png)
 
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T3.2.png)
