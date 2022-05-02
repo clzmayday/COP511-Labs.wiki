@@ -186,6 +186,10 @@ Yes; Because the two tables are related.
 
 Yes
 
+**Question 12:**
+
+1 and 4
+
 **Challenge Task 9:**
 
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.1.png)
