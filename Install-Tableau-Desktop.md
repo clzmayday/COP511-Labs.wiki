@@ -8,4 +8,6 @@ Go to the landing page (STEP 1) to download Tableau Desktop and enter the produc
 3. Activate with your product key:  TCBX-D094-DE00-C2CE-90CC 
 4. Already have a copy of Tableau Desktop installed? Update your license in the application: Help menu → Manage Product Keys
 
+Are you new to Tableau? Here is the [Student Resource Page](https://community.tableau.com/s/students) to help you get started.
+
 Students can continue using Tableau after the class is over by individually requesting their own one-year license through Tableau for Students.
