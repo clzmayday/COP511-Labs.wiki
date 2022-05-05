@@ -140,6 +140,10 @@ Yes
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T3.3.png)
 
 
+**Question 5:**
+
+Yes
+
 **Question 6:**
 
 Yes
@@ -200,3 +204,7 @@ Yes
 
 ![](https://github.com/clzmayday/NeverFindMe/raw/main/Answer/2.T9.4.png)
 
+**Section 3**
+
+**Question 1:**
+Yes
